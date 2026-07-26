@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Carpetas de PyInstaller (Lo que genera el .exe)
+dist/
+build/
+*.spec
+
+# Archivos de configuración local (Para que no subas tus rutas personales)
+config.json
+
+# Sistema
+.DS_Store
+Thumbs.db

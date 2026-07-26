@@ -1,0 +1,4 @@
+Repo sugerido: mindata-autoscreen-interno
+Git pendiente: https://github.com/KYNOVA-asd/mindata-autoscreen-interno
+Tipo: Solo desarrollo
+Nota: Subir sin capturas internas, ejecutables ni archivos generados.

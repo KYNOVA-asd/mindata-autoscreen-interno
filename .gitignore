@@ -1,0 +1,45 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+.vs/
+
+# Dependencias y builds
+node_modules/
+vendor/
+bin/
+obj/
+dist/
+build/
+out/
+.next/
+.angular/
+coverage/
+
+# Configuración privada
+.env
+.env.*
+*.local
+appsettings.Development.json
+
+# Datos sensibles o generados
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.dump
+*.zip
+*.rar
+*.7z
+
+# Logs y temporales
+*.log
+logs/
+tmp/
+temp/
+*.tmp
